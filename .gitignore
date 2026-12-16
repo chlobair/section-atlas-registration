@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# images and analysis output stay out of the repository
+*.tif
+*.tiff
+*.npy
+_orient/
+_register/
+_fp/
+oriented/

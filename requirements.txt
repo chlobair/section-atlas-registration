@@ -1,0 +1,9 @@
+napari[pyside6]>=0.5
+brainglobe-atlasapi>=2.0
+numpy
+scipy
+scikit-image
+tifffile
+pandas
+matplotlib
+pillow
