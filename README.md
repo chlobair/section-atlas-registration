@@ -16,9 +16,8 @@ anatomy. Each drag becomes a landmark in a Gaussian radial-basis correction, so
 local fixes stay local. The labelled channel stays hidden until the boundaries
 are locked, so cell positions cannot influence where borders are drawn.
 
-Used for the CEA cell counts (Extended Data Fig. 6d; `--region CEA`) and fiber
-placements (Fig. 3b; plate at `--ap 6500`) in
-Bair-Marshall, Mengden et al. (2026).
+Developed for the cell counts and fiber placements in Bair-Marshall, Mengden et
+al. (2026).
 
 ## Install
 
